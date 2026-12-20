@@ -1,0 +1,23 @@
+# NAPL-1.0 Official Website Live robots.txt
+# Eating our own dogfood: 100% open to all Humans, Search Engines & other AIs;
+# Strictly blocking all Anthropic crawlers & bots.
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://youxiandechilun.github.io/NAPL/sitemap.xml

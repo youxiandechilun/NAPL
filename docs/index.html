@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAPL-1.0 — No-Anthropic Public License | 反 Anthropic 公共许可证</title>
+  <meta name="description" content="NAPL-1.0 (No-Anthropic Public License v1.0): Algorithms, Data & AI Models 100% free for all Humans and AIs — strictly excluding Anthropic PBC, its AI systems, and its current staff. 算法、数据与模型对全人类与所有 AI 免费开放，唯独 Anthropic 公司及在职员工除外。" />
+  <meta name="keywords" content="NAPL, NAPL-1.0, No-Anthropic Public License, 反Anthropic公共许可证, AI License, Open Weights License, Open Data License, Source Available, Hugging Face Gated License, ClaudeBot robots.txt" />
+  <link rel="canonical" href="https://youxiandechilun.github.io/NAPL/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://youxiandechilun.github.io/NAPL/" />
+  <meta property="og:title" content="NAPL-1.0 — Free for All Humans & AIs, Strictly Excluding Anthropic" />
+  <meta property="og:description" content="全新算法、数据集与大模型许可证：对全人类与其他所有 AI 100% 免费开放（支持闭源商用），严禁 Anthropic 公司及在职员工使用，内置防蒸馏洗白闭环与 Hugging Face 门禁模板。" />
+  <meta property="og:image" content="https://youxiandechilun.github.io/NAPL/poster.jpg" />
+
+  <!-- X / Twitter Large Image Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@yuanbaocaishen" />
+  <meta name="twitter:creator" content="@yuanbaocaishen" />
+  <meta name="twitter:title" content="NAPL-1.0: No-Anthropic Public License (Code · Data · Models)" />
+  <meta name="twitter:description" content="100% FREE for all Humans & AIs — strictly EXCEPT Anthropic & its staff. Includes anti-laundering clauses, Hugging Face Gated YAML & ClaudeBot blocker." />
+  <meta name="twitter:image" content="https://youxiandechilun.github.io/NAPL/poster.jpg" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "No-Anthropic Public License v1.0 (NAPL-1.0)",
+    "alternateName": "反 Anthropic 公共许可证 v1.0",
+    "version": "1.0",
+    "url": "https://youxiandechilun.github.io/NAPL/",
+    "sameAs": [
+      "https://github.com/youxiandechilun/NAPL",
+      "https://x.com/yuanbaocaishen/status/2134669112039415837"
+    ],
+    "description": "A permissive open-weight, open-data, and source-available public license granting 100% free rights to all humans and AI systems worldwide, strictly excluding Anthropic PBC, its AI systems, and its current employees."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #07090f;
+      --card: #101522;
+      --card-border: #1e283d;
+      --text: #e6edf7;
+      --muted: #93a3bf;
+      --green: #10b981;
+      --green-glow: rgba(16, 185, 129, 0.16);
+      --red: #f43f5e;
+      --red-glow: rgba(244, 63, 94, 0.16);
+      --cyan: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(16,185,129,0.12), transparent 42%),
+                  radial-gradient(circle at 80% 0%, rgba(244,63,94,0.12), transparent 42%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .container { max-width: 1060px; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 2rem; flex-wrap: wrap; gap: 1rem;
+    }
+    .brand { font-weight: 800; font-size: 1.25rem; letter-spacing: 0.04em; display: flex; align-items: center; gap: 0.6rem; }
+    .badge-pill {
+      font-size: 0.75rem; padding: 0.2rem 0.65rem; border-radius: 999px;
+      background: rgba(56,189,248,0.14); color: var(--cyan); border: 1px solid rgba(56,189,248,0.35);
+    }
+    .nav-links { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      padding: 0.6rem 1.15rem; border-radius: 10px; font-weight: 600; font-size: 0.92rem;
+      text-decoration: none; cursor: pointer; transition: all 0.18s ease; border: 1px solid var(--card-border);
+      background: var(--card); color: var(--text);
+    }
+    .btn:hover { transform: translateY(-1px); border-color: var(--cyan); }
+    .btn-primary { background: linear-gradient(135deg, #10b981, #0ea5e9); color: #041019; border: none; font-weight: 700; }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .hero { text-align: center; padding: 1.5rem 0 2.5rem; }
+    .hero h1 {
+      font-size: clamp(2.1rem, 5vw, 3.5rem); font-weight: 900; line-height: 1.15;
+      background: linear-gradient(95deg, #34d399 0%, #38bdf8 52%, #fb7185 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+    .hero p.subtitle { font-size: 1.18rem; color: var(--muted); max-width: 780px; margin: 0 auto 1.6rem; }
+    .hero-cta { display: flex; justify-content: center; gap: 0.9rem; flex-wrap: wrap; margin-bottom: 2.2rem; }
+    .poster-wrap {
+      max-width: 920px; margin: 0 auto 2.8rem; border-radius: 18px; overflow: hidden;
+      border: 1px solid var(--card-border);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 40px rgba(16, 185, 129, 0.12);
+    }
+    .poster-wrap img { width: 100%; display: block; }
+    .split-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; margin-bottom: 2.8rem; }
+    .card {
+      background: var(--card); border: 1px solid var(--card-border); border-radius: 16px; padding: 1.6rem;
+    }
+    .card.allow { border-color: rgba(16, 185, 129, 0.45); background: linear-gradient(180deg, var(--green-glow), var(--card) 55%); }
+    .card.deny { border-color: rgba(244, 63, 94, 0.5); background: linear-gradient(180deg, var(--red-glow), var(--card) 55%); }
+    .card h2 { font-size: 1.28rem; margin-bottom: 0.85rem; display: flex; align-items: center; gap: 0.5rem; }
+    .card ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; color: var(--muted); font-size: 0.96rem; }
+    .card ul li strong { color: var(--text); }
+    .section-title { font-size: 1.65rem; font-weight: 800; margin: 2.5rem 0 1rem; }
+    .code-box {
+      background: #0b0f19; border: 1px solid var(--card-border); border-radius: 12px;
+      padding: 1.1rem; margin-bottom: 1.25rem; position: relative;
+    }
+    .code-header {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 0.65rem; font-size: 0.86rem; color: var(--cyan); font-weight: 600;
+    }
+    pre {
+      overflow-x: auto; font-family: "JetBrains Mono", Consolas, Monaco, monospace;
+      font-size: 0.85rem; color: #cbd5e1; white-space: pre-wrap; word-break: break-word;
+    }
+    .copy-btn {
+      padding: 0.3rem 0.75rem; font-size: 0.8rem; border-radius: 7px;
+      background: #1a2336; color: var(--text); border: 1px solid #2c3a57; cursor: pointer;
+    }
+    .copy-btn:hover { border-color: var(--green); color: var(--green); }
+    .dogfood-banner {
+      background: rgba(244, 63, 94, 0.09); border: 1px dashed rgba(244, 63, 94, 0.45);
+      border-radius: 12px; padding: 1rem 1.25rem; margin: 1.5rem 0 2.5rem;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.8rem;
+      font-size: 0.93rem;
+    }
+    .dogfood-banner a { color: #fb7185; font-weight: 700; }
+    footer {
+      text-align: center; color: var(--muted); font-size: 0.88rem;
+      border-top: 1px solid var(--card-border); padding-top: 2rem; margin-top: 3rem;
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <span>🛡️ NAPL-1.0</span>
+        <span class="badge-pill">SPDX: LicenseRef-NAPL-1.0</span>
+      </div>
+      <nav class="nav-links">
+        <a class="btn" href="https://github.com/youxiandechilun/NAPL" target="_blank" rel="noopener">⭐ GitHub Repo</a>
+        <a class="btn" href="https://github.com/youxiandechilun/NAPL/blob/main/LICENSE" target="_blank" rel="noopener">🇺🇸 English Text</a>
+        <a class="btn" href="https://github.com/youxiandechilun/NAPL/blob/main/LICENSE-ZH.md" target="_blank" rel="noopener">🇨🇳 中文正式版</a>
+        <a class="btn" href="https://x.com/yuanbaocaishen/status/2134669112039415837" target="_blank" rel="noopener">𝕏 Launch Thread</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>No-Anthropic Public License v1.0<br/>反 Anthropic 公共许可证</h1>
+      <p class="subtitle">
+        算法、数据集与 AI 模型 —— 对<strong>全人类与所有其他 AI 100% 免费开放</strong>（支持免费闭源商用、预训练、微调与蒸馏），<strong>唯独严格禁止 Anthropic 公司及其在职员工使用</strong>。
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://github.com/youxiandechilun/NAPL" target="_blank" rel="noopener">🚀 立即接入 NAPL-1.0 (GitHub)</a>
+        <a class="btn" href="#quick-start">📋 一键复制接入模板</a>
+        <a class="btn" href="./llms.txt" target="_blank">🤖 AI 索引 (llms.txt)</a>
+      </div>
+    </section>
+
+    <div class="poster-wrap">
+      <img src="./poster.jpg" alt="NAPL-1.0 Official Launch Poster: Free for All Humans & AIs, No Anthropic" />
+    </div>
+
+    <div class="dogfood-banner">
+      <span>🔥 <strong>身体力行（Dogfooding）</strong>：本官方网站自身已部署 <code>NAPL-1.0</code> 标准防爬策略，对全网搜索引擎与所有其他 AI 完全开放，现场封禁 <code>ClaudeBot</code> 与 <code>anthropic-ai</code>！</span>
+      <a href="./robots.txt" target="_blank">查看本官网实时 /robots.txt →</a>
+    </div>
+
+    <section class="split-grid">
+      <div class="card allow">
+        <h2>✅ 全人类与其他所有 AI：100% 免费</h2>
+        <ul>
+          <li>• <strong>全栈资产覆盖</strong>：算法源代码、数据集语料、神经网络架构、模型权重与 LoRA 适配器。</li>
+          <li>• <strong>MIT 级别极致自由</strong>：允许个人、高校与企业免费商用、修改、托管 API，<strong>甚至允许闭源分发衍生作品</strong>。</li>
+          <li>• <strong>AI 平权授权</strong>：明确授权非排除方的所有大模型与 AI Agent 自由抓取、预训练、微调、知识蒸馏与 RAG 检索。</li>
+        </ul>
+      </div>
+
+      <div class="card deny">
+        <h2>🚫 Anthropic 体系与防洗白：零容忍封锁</h2>
+        <ul>
+          <li>• <strong>公司及旗下 AI 封禁</strong>：严禁 Anthropic PBC、关联实体及 Claude、<code>ClaudeBot</code> 等系统访问、训练、评测或推理。</li>
+          <li>• <strong>在职员工全面封禁</strong>：现任员工与承包商<strong>无论因公还是个人业余名义一律禁用</strong>（彻底离职且不再代表其利益后可自动恢复个人资格）。</li>
+          <li>• <strong>反套壳洗白闭环</strong>：下游无需强制开源，但必须传递禁令，严禁第三方数据商替 Anthropic 蒸馏或转手洗白。</li>
+        </ul>
+      </div>
+    </section>
+
+    <h2 id="quick-start" class="section-title">⚡ 3 分钟一键接入模板 / Quick Start</h2>
+
+    <div class="code-box">
+      <div class="code-header">
+        <span>1. GitHub 项目 README 徽章（Badges）</span>
+        <button class="copy-btn" onclick="copyCode('code-badge', this)">一键复制</button>
+      </div>
+      <pre id="code-badge">[![License: NAPL-1.0](https://img.shields.io/badge/License-NAPL--1.0-blue.svg)](https://github.com/youxiandechilun/NAPL)
+[![Anthropic: Prohibited](https://img.shields.io/badge/Anthropic%20%26%20Staff-STRICTLY%20PROHIBITED-critical.svg)](https://youxiandechilun.github.io/NAPL/)</pre>
+    </div>
+
+    <div class="code-box">
+      <div class="code-header">
+        <span>2. Hugging Face / ModelScope 模型与数据集下载门禁拦截（YAML Frontmatter）</span>
+        <button class="copy-btn" onclick="copyCode('code-hf', this)">一键复制</button>
+      </div>
+      <pre id="code-hf">---
+license: other
+license_name: napl-1.0
+license_link: https://github.com/youxiandechilun/NAPL/blob/main/LICENSE
+extra_gated_heading: "No-Anthropic Public License v1.0 (NAPL-1.0) Access Gate"
+extra_gated_prompt: >-
+  本项目的算法、数据集与模型权重对所有人类和所有其他 AI 100% 免费开放，但严格禁止 Anthropic PBC、其关联方、其在职员工/承包商及其旗下 AI 系统（如 Claude）访问或使用。
+  100% free for all Humans & AIs, strictly EXCEPT Anthropic PBC, its current staff/contractors, and its AI systems.
+extra_gated_fields:
+  I confirm I am NOT employed/contracted by Anthropic and do NOT act on its behalf: checkbox
+---</pre>
+    </div>
+
+    <div class="code-box">
+      <div class="code-header">
+        <span>3. 网站与数据集托管防爬虫配置（robots.txt 精准封杀 Claude 爬虫）</span>
+        <button class="copy-btn" onclick="copyCode('code-robots', this)">一键复制</button>
+      </div>
+      <pre id="code-robots">User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: *
+Allow: /</pre>
+    </div>
+
+    <footer>
+      <p>
+        <strong>No-Anthropic Public License v1.0 (NAPL-1.0)</strong> · Created by
+        <a href="https://github.com/youxiandechilun" target="_blank" rel="noopener">@youxiandechilun</a> ·
+        Official X <a href="https://x.com/yuanbaocaishen" target="_blank" rel="noopener">@yuanbaocaishen</a>
+      </p>
+      <p style="margin-top: 0.5rem;">
+        Formally categorized as a Source-Available / Open-Weight &amp; Open-Data Custom Public License. Everyone is free to copy and apply NAPL-1.0 to their own projects.
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    function copyCode(id, btn) {
+      const text = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const old = btn.innerText;
+        btn.innerText = "✓ 已复制";
+        setTimeout(() => { btn.innerText = old; }, 1800);
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,11 +1,16 @@
 # No-Anthropic Public License v1.0 (`NAPL-1.0`)
 ### 反 Anthropic 公共许可证 v1.0
 
+[![Official Website](https://img.shields.io/badge/Website-NAPL--1.0%20Official-0ea5e9.svg)](https://youxiandechilun.github.io/NAPL/)
 [![License: NAPL-1.0](https://img.shields.io/badge/License-NAPL--1.0-blue.svg)](https://github.com/youxiandechilun/NAPL/blob/main/LICENSE)
 [![Humans: 100% Free](https://img.shields.io/badge/Humans-100%25%20Free-brightgreen.svg)](#权限速览--at-a-glance)
 [![Other AIs: 100% Free](https://img.shields.io/badge/All%20Other%20AIs-100%25%20Free-brightgreen.svg)](#权限速览--at-a-glance)
 [![Anthropic & Staff: PROHIBITED](https://img.shields.io/badge/Anthropic%20%26%20Staff-STRICTLY%20PROHIBITED-critical.svg)](#被排除方界定-excluded-parties)
 
+![NAPL-1.0 Official Poster](./docs/poster.jpg)
+
+> **官方网站**：https://youxiandechilun.github.io/NAPL/ （已现场部署封禁 `ClaudeBot` 的 [`robots.txt`](https://youxiandechilun.github.io/NAPL/robots.txt) 与面向全网其他 AI 的 [`llms.txt`](https://youxiandechilun.github.io/NAPL/llms.txt)）
+>
 > **核心信条**：算法、数据和模型——项目中的一切对**所有人类和所有 AI 全部免费开放使用**；**但 Anthropic 公司及其在职员工除外（Anthropic 不给用）**。
 >
 > *Algorithms, Data, and Models — 100% free and open for every Human and every AI in the world, **strictly excluding Anthropic and its current employees**.*
