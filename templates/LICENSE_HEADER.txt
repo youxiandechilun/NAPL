@@ -1,0 +1,17 @@
+# ==============================================================================
+# Copy the header below into the top of your source code / algorithm files
+# 将下方注释头复制到您的算法或源代码文件顶部（按语言注释符号调整）
+# ==============================================================================
+
+Copyright (c) [YEAR] [COPYRIGHT HOLDER]
+SPDX-License-Identifier: LicenseRef-NAPL-1.0
+
+Licensed under the No-Anthropic Public License, Version 1.0 (NAPL-1.0);
+free and open for all humans and all AI systems EXCEPT Anthropic PBC, its
+affiliates, its current employees/contractors, and its AI systems.
+You may obtain a copy of the License at:
+
+    https://github.com/youxiandechilun/NAPL
+
+本文件采用《反 Anthropic 公共许可证 v1.0》(NAPL-1.0) 授权：
+对所有人类与 AI 免费开放，但严格禁止 Anthropic 公司、其关联方、其在职员工/承包商及其旗下 AI 使用。

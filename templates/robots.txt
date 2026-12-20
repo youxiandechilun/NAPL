@@ -1,0 +1,24 @@
+# ==============================================================================
+# robots.txt Template for NAPL-1.0 Projects (Datasets, Docs, Model Hubs, Web)
+# 放行全人类搜索引擎与其他所有 AI 爬虫，精准封禁 Anthropic 旗下所有已知爬虫
+# ==============================================================================
+
+# Block Anthropic AI Training, Search, and Fetching Bots
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+# Allow all other Humans, Search Engines, and AI Agents freely
+User-agent: *
+Allow: /
